@@ -16,7 +16,7 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    width: 1440px;
+    width: 100%;
     color: var(--text);
 }
 a {
@@ -32,7 +32,7 @@ ul {
 }
 
 .header-container {
-    width: 1200px;
+    max-width: 1248px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -104,13 +104,17 @@ ul {
 .hero {
     background: var(--bg-light);
     padding: 80px 0;
+    width:100%;
 }
 .hero-container {
-    width: 1200px;
+    max-width: 1248px;
+    width:100%;
+    padding:0 24px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 .hero-text {
     width: 700px;
@@ -188,8 +192,10 @@ ul {
     padding: 80px 0;
 }
 .section-container {
-    width: 1200px;
+    max-width: 1248px;
+    width:100%;
     margin: 0 auto;
+    padding:0 24px;
 }
 
 .section-head {
@@ -385,12 +391,21 @@ ul {
     gap: 16px;
 }
 .socials a {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--text);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: var(--white);
-    font-size: 16px;
+    font-size: 20px;
     transition: 0.3s;
 }
+
 .socials a:hover {
-    color: var(--primary);
+    background: var(--primary);
+    border-color: var(--primary);
 }
 .copyright {
     margin-top: 24px;
